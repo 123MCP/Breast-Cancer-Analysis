@@ -12,10 +12,10 @@ An exploratory Python analysis of the [Breast Cancer Wisconsin (Diagnostic) data
 - **Strongest Predictors:** The "worst" (largest) measurements—such as `concave points_worst`, `perimeter_worst`, and `radius_worst`—had the highest Pearson correlations with malignancy.
 
 ### Benign vs. Malignant Feature Distributions
-[tumor_features_comparison.png]
+[./tumor_features_comparison.png]
 
 ### Top 10 Features Correlated with Malignancy
-[top_malignancy_predictors.png]
+[./top_malignancy_predictors.png]
 
 ## Limitations & Next Steps
 - This dataset measures cell-nucleus geometry from biopsy images rather than genomic or survival outcomes, and Pearson correlation only captures linear relationships.
